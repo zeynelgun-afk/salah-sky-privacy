@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salah Sky — Privacy Policy / Gizlilik Politikası</title>
+<style>
+:root { --zemin:#ffffff; --yazi:#1b1d33; --ikincil:#4a4e6e; --cizgi:#d9dbea; --vurgu:#3f4580; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --zemin:#14122b; --yazi:#ecebff; --ikincil:#b9b7d9; --cizgi:#34315a; --vurgu:#aab0ff; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--zemin); color:var(--yazi); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+nav { display:flex; gap:12px; margin-bottom: 8px; }
+nav a { color:var(--vurgu); font-weight:600; }
+h1 { font-size: 1.6rem; line-height:1.25; margin: 28px 0 8px; }
+h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+p, li { color: var(--yazi); }
+em { color: var(--ikincil); }
+code { font-size: .92em; overflow-wrap: anywhere; }
+.tablo { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+th, td { border: 1px solid var(--cizgi); padding: 8px; text-align: left; vertical-align: top; }
+hr { border: 0; border-top: 1px solid var(--cizgi); margin: 48px 0 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
+<section id="en" lang="en">
+<h1>Privacy Policy — Salah Sky: Prayer Times</h1>
+<p><em>Android app, package <code>com.zeynelgun.namazvakti</code>. Developer: Zeynel Abidin Gün (Adana, Türkiye).</em> <em>Effective date: 19 December 2026. Contact: zeynelgun@gmail.com.</em></p>
+<p>This policy explains what the app does with information. In short: <strong>there is no account, no advertising, no analytics and no tracking.</strong> The developer runs no server and receives no data from the app.</p>
+<h2>1. Information that stays on your phone</h2>
+<p>The app stores the following only on your phone, in its private app storage:</p>
+<ul><li>your settings (chosen place and its coordinates, calculation method, notification choices, adhan sound, silent-mode and Hijri calendar options);</li><li>downloaded and calculated prayer timetables, the alarm list and the data shown by the home-screen widgets;</li><li>your missed-prayer (qada) counter;</li><li>the results of your last nearby-mosque searches (up to 20 searches: the search point and the mosques found);</li><li>if you choose your own adhan sound file, the app keeps permission to read that file; the file is not copied or uploaded.</li></ul>
+<p>You can delete all of this at any time from Android settings (Apps › the app › Storage › Clear data) or by uninstalling the app. If Android backup is turned on in your phone, Android may include this app data in your own backup in your Google account; the developer has no access to that backup.</p>
+<h2>2. Information that leaves your phone</h2>
+<p>The app contacts only the services below, over encrypted HTTPS connections. Each request carries the usual technical information of any internet connection (your IP address and an app identifier "NamazVakti/version" in the request header). The app sends no name, e-mail, phone number, device identifier or advertising identifier.</p>
+<div class="tablo"><table><thead><tr><th>When</th><th>Service</th><th>What is sent</th></tr></thead><tbody><tr><td>You choose a place in <strong>Türkiye</strong> (and at most once a day after that, also in the background)</td><td><code>ezanvakti.emushaf.net</code> (an unofficial service that republishes the Diyanet timetables)</td><td>the code of the chosen district; when you browse the province/district list, the province code</td></tr><tr><td>You choose a place in <strong>Malaysia</strong> (and at most once a day after that)</td><td>JAKIM e-solat, <code>www.e-solat.gov.my</code></td><td>the JAKIM zone code of the chosen place and the date range</td></tr><tr><td>You choose a place in <strong>Singapore</strong></td><td>MUIS timetable on <code>data.gov.sg</code></td><td>nothing about you or your place (the whole public timetable is downloaded)</td></tr><tr><td>You choose a place in <strong>Bosnia and Herzegovina</strong></td><td><code>api.vaktija.ba</code></td><td>the code of the chosen town and the year</td></tr><tr><td>You open <strong>Nearby mosques</strong></td><td>One OpenStreetMap Overpass server (<code>overpass-api.de</code>, <code>lz4.overpass-api.de</code>, <code>maps.mail.ru</code>, <code>overpass.private.coffee</code> or <code>overpass.kumi.systems</code>, tried in that order)</td><td>the coordinates of the search point (your approximate location if you allowed it, otherwise the centre of the chosen place) and the search radius</td></tr></tbody></table></div>
+<p>For all other countries, prayer times are calculated on your phone and no request is made.</p>
+<p>These services are run by third parties with their own privacy policies; the app does not control what they log.</p>
+<h2>3. Location</h2>
+<p>The app asks for <strong>approximate location only</strong>, and only when you tap "Use my location", turn on "Update location when travelling" (checked when you open the app) or open "Nearby mosques". It never asks for precise or background location. Your location is used on the phone to find the nearest place in the app's built-in city list. Coordinates are sent off the phone only for the nearby-mosque search described above. If you refuse permission, you can still choose a place from the list.</p>
+<h2>4. Other permissions</h2>
+<ul><li><strong>Notifications, alarms and reminders</strong>: to show prayer-time notifications at the exact time.</li><li><strong>Start at boot</strong>: to set the alarms again after the phone restarts.</li><li><strong>Foreground service (media playback)</strong>: to play the adhan you chose when a prayer time begins; you can stop it from the notification or with the volume/power button.</li><li><strong>Do Not Disturb access</strong> (only if you turn on "Silent at prayer time"): to switch the phone to silent or vibrate for the duration you choose and then switch it back.</li></ul>
+<h2>5. Sharing and opening other apps</h2>
+<p>The app shares nothing by itself. When you tap "Share" on the monthly timetable, Android's share menu opens and you choose where the text goes. When you tap a mosque, your maps app opens with that mosque's coordinates. Links in the About screen open in your browser.</p>
+<h2>6. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect information from them.</p>
+<h2>7. Retention and deletion</h2>
+<p>The developer stores no data about you, so there is nothing to delete on the developer's side. Data on your phone is kept until you change it, clear the app data or uninstall the app (cached timetables older than a few days and the alarm list are replaced automatically).</p>
+<h2>8. Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+<h2>9. Contact</h2>
+<p>Questions about this policy: zeynelgun@gmail.com.</p>
+</section>
+<hr>
+<section id="tr" lang="tr">
+<h1>Gizlilik Politikası — Salah Sky: Namaz Vakti, Kıble</h1>
+<p><em>Android uygulaması, paket <code>com.zeynelgun.namazvakti</code>. Geliştirici: Zeynel Abidin Gün (Adana, Türkiye).</em> <em>Yürürlük tarihi: 19 Aralık 2026. İletişim: zeynelgun@gmail.com.</em></p>
+<p>Bu politika uygulamanın bilgilerle ne yaptığını anlatır. Kısaca: <strong>hesap, reklam, analiz ve izleme yoktur.</strong> Geliştiricinin sunucusu yoktur; uygulamadan geliştiriciye hiçbir veri gelmez.</p>
+<h2>1. Telefonunuzda kalan bilgiler</h2>
+<p>Uygulama şunları yalnız telefonunuzda, kendi özel depolama alanında saklar:</p>
+<ul><li>ayarlarınız (seçilen yer ve koordinatı, hesap yöntemi, bildirim seçimleri, ezan sesi, vakitte sessiz ve hicri takvim ayarları);</li><li>indirilen ve hesaplanan vakit çizelgeleri, alarm listesi ve ana ekran parçacıklarının gösterdiği veri;</li><li>kaza namazı sayacınız;</li><li>son yakındaki cami aramalarınızın sonucu (en çok 20 arama: arama noktası ve bulunan camiler);</li><li>kendi ezan ses dosyanızı seçerseniz o dosyayı okuma izni; dosya kopyalanmaz, hiçbir yere yüklenmez.</li></ul>
+<p>Bunların hepsini istediğiniz zaman Android ayarlarından (Uygulamalar › uygulama › Depolama › Verileri temizle) ya da uygulamayı kaldırarak silebilirsiniz. Telefonunuzda Android yedeklemesi açıksa Android bu verileri Google hesabınızdaki kendi yedeğinize koyabilir; geliştiricinin bu yedeğe erişimi yoktur.</p>
+<h2>2. Telefonunuzdan çıkan bilgiler</h2>
+<p>Uygulama yalnız aşağıdaki servislere, şifreli HTTPS bağlantısıyla bağlanır. Her istekte her internet bağlantısındaki olağan teknik bilgi bulunur (IP adresiniz ve istek başlığında "NamazVakti/sürüm" uygulama tanıtıcısı). Uygulama ad, e-posta, telefon numarası, cihaz kimliği ya da reklam kimliği göndermez.</p>
+<div class="tablo"><table><thead><tr><th>Ne zaman</th><th>Servis</th><th>Ne gönderilir</th></tr></thead><tbody><tr><td><strong>Türkiye</strong>'de bir yer seçtiğinizde (sonra günde en çok bir kez, arka planda da)</td><td><code>ezanvakti.emushaf.net</code> (Diyanet çizelgelerini yeniden yayımlayan gayriresmî bir servis)</td><td>seçilen ilçenin kodu; il / ilçe listesine bakarken il kodu</td></tr><tr><td><strong>Malezya</strong>'da bir yer seçtiğinizde (sonra günde en çok bir kez)</td><td>JAKIM e-solat, <code>www.e-solat.gov.my</code></td><td>seçilen yerin JAKIM bölge kodu ve tarih aralığı</td></tr><tr><td><strong>Singapur</strong>'da bir yer seçtiğinizde</td><td><code>data.gov.sg</code>'deki MUIS çizelgesi</td><td>sizinle ya da yerinizle ilgili hiçbir şey (herkese açık çizelgenin tamamı indirilir)</td></tr><tr><td><strong>Bosna-Hersek</strong>'te bir yer seçtiğinizde</td><td><code>api.vaktija.ba</code></td><td>seçilen kasabanın kodu ve yıl</td></tr><tr><td><strong>Yakındaki camiler</strong>'i açtığınızda</td><td>Bir OpenStreetMap Overpass sunucusu (<code>overpass-api.de</code>, <code>lz4.overpass-api.de</code>, <code>maps.mail.ru</code>, <code>overpass.private.coffee</code> ya da <code>overpass.kumi.systems</code>; bu sırayla denenir)</td><td>arama noktasının koordinatı (izin verdiyseniz yaklaşık konumunuz, vermediyseniz seçilen yerin merkezi) ve arama yarıçapı</td></tr></tbody></table></div>
+<p>Öteki bütün ülkelerde vakitler telefonunuzda hesaplanır; hiçbir istek yapılmaz.</p>
+<p>Bu servisleri üçüncü taraflar işletir ve kendi gizlilik politikaları vardır; uygulama onların neyi kaydettiğini denetleyemez.</p>
+<h2>3. Konum</h2>
+<p>Uygulama <strong>yalnız yaklaşık konum</strong> ister; o da yalnız "Konumumu kullan"a dokunduğunuzda, "Yolculukta konumu güncelle"yi açtığınızda (uygulama açılınca bakılır) ya da "Yakındaki camiler"i açtığınızda. Kesin konum ya da arka planda konum istemez. Konumunuz telefonda, uygulamanın içindeki şehir listesinden en yakın yeri bulmak için kullanılır. Koordinat telefondan yalnız yukarıdaki cami aramasında çıkar. İzin vermezseniz yeri listeden seçebilirsiniz.</p>
+<h2>4. Öteki izinler</h2>
+<ul><li><strong>Bildirimler, alarmlar ve hatırlatıcılar</strong>: vakit bildirimini tam saatinde göstermek için.</li><li><strong>Açılışta başlama</strong>: telefon yeniden açılınca alarmları yeniden kurmak için.</li><li><strong>Ön plan hizmeti (medya oynatma)</strong>: vakit girince seçtiğiniz ezanı çalmak için; bildirimden ya da ses / güç tuşuyla durdurabilirsiniz.</li><li><strong>Rahatsız Etmeyin erişimi</strong> (yalnız "Vakitte sessiz"i açarsanız): telefonu seçtiğiniz süre boyunca sessize ya da titreşime alıp sonra eski hâline döndürmek için.</li></ul>
+<h2>5. Paylaşma ve başka uygulamaları açma</h2>
+<p>Uygulama kendiliğinden hiçbir şey paylaşmaz. Aylık tabloda "Paylaş"a dokunduğunuzda Android'in paylaşım menüsü açılır, metnin nereye gideceğini siz seçersiniz. Bir camiye dokunduğunuzda harita uygulamanız o caminin koordinatıyla açılır. Hakkında ekranındaki bağlantılar tarayıcınızda açılır.</p>
+<h2>6. Çocuklar</h2>
+<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek bilgi toplamaz.</p>
+<h2>7. Saklama ve silme</h2>
+<p>Geliştirici sizinle ilgili hiçbir veri saklamaz; bu yüzden geliştirici tarafında silinecek bir şey yoktur. Telefonunuzdaki veri siz değiştirene, uygulama verisini temizleyene ya da uygulamayı kaldırana kadar durur (birkaç günden eski çizelgeler ve alarm listesi kendiliğinden yenilenir).</p>
+<h2>8. Değişiklikler</h2>
+<p>Bu politika değişirse yeni sürüm aynı adreste, yeni yürürlük tarihiyle yayımlanır.</p>
+<h2>9. İletişim</h2>
+<p>Bu politika hakkında sorular: zeynelgun@gmail.com.</p>
+</section>
+</main>
+</body>
+</html>
